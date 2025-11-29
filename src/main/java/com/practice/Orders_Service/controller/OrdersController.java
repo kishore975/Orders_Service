@@ -65,19 +65,5 @@ public class OrdersController {
 	}
 	
 	 
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
 
 }
